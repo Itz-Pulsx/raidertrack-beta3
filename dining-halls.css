@@ -1,8 +1,9 @@
+/* Mohamed's CSS Page*/
 h1{
     text-align: center;
     text-transform: uppercase;
     text-font-family: 'Arial', sans-serif;
-    font-size: 40px;
+    font-size: 2.5rem;
 }
 body {
     margin: 0;
@@ -11,19 +12,43 @@ body {
 header{
     position: absolute;
     color: white;
-    top: 0px;
+    top: 0rem;
     background-color: #6E0707;
-    height: 50 px;
     width:  100%;
-    padding: 0px;   
+    padding: 0rem;   
 }   
-li{
-    text-transform: capitalize;
-    font-size: 50px;
+
+ul {
+    list-style: none;
 }
+
+.accordion {
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    width: 100%;
+    border: none;
+    text-align: left;
+    font-size: 2.5rem;
+    padding: .75rem;
+    font-family: Georgia, serif;
+}
+
+.accordion:hover {
+    color: #6E0707;
+}
+
+.panel {
+    display: none;
+    padding-left: 2.5rem;
+    font-size: 1.5rem;
+    color: #333;
+}
+
+
 img{
-    width: 50px;
-    height: 50px;
+    width: 3.125rem;
+    height: 3.125rem;
 }
 .home-icon{
     position: absolute;
@@ -60,11 +85,11 @@ img{
     position: absolute;
     top: 60px;
     left: 40px;
-    font-size: 50px;
+    font-size: 3.125rem;
 }
 .list2{
     position: absolute;
     top: 80px;
     right: 60px;
-    font-size: 50px;
+    font-size: 3.125rem;
 }

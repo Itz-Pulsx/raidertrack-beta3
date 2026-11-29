@@ -34,19 +34,6 @@ main{
     background-position: center;
     height: 500px;
 }
-.transaction-buttons{
-    text-align: center;
-    background-color: #180000;
-    padding: 15px;
-}
-button{
-    width: 40%;
-    height: 45px;
-    background-color: #f5eeee;
-    color: black;
-    font-size: 18px;
-    font-weight: bold;
-}
 .top-bar{
     background-color: #8b0000;
     display: flex;
@@ -87,7 +74,6 @@ main{
 }
 
 main h2,
-.transaction-buttons,
 table{
     position: relative;
     z-index: 1;

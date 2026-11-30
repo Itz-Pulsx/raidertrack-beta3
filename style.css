@@ -27,20 +27,11 @@ header{
     padding: 0rem;   
 } 
 
-.school-name {
-  position: absolute;
-  top: 0;
-  left: 442px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 556px;
-  height: 142px;
-  margin: 0;
-  line-height: normal;
-  font-family: "Irish Grover-Regular", Helvetica;
-  font-size: 96px;
-  color: #ffffff;
+h1{
+    text-align: center;
+    text-transform: uppercase;
+    text-font-family: 'Arial', sans-serif;
+    font-size: 2.5rem;
 }
 
 

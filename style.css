@@ -1,4 +1,4 @@
-/*Ashtons Style PAGE!*/
+/*Ashtons Style PAGE*/
 html,
 body {
   height: 100%;
@@ -8,106 +8,114 @@ body {
 .page {
   position: relative;
   width: 100%;
-  min-width: 1440px;
-  min-height: 1024px;
   overflow: hidden;
   background-color: #ffffff;
   background-image: url("img/Rectangle_17.png"), url("img/image_3.png");
   background-repeat: no-repeat, no-repeat;
-  background-position: 248px 169px, 0 72px;
-  background-size: 944px 812px, 1440px 952px;
+  background-position: 50% 79.717%, 0 100%;
+  background-size: 65.556% 79.297%, 100% 92.969%;
+  height: 100%;
 }
 
-header{
-    position: absolute;
-    color: white;
-    top: 0rem;
-    background-color: #6E0707;
-    width:  100%;
-    padding: 0rem;   
-} 
-
-h1{
-    text-align: center;
-    text-transform: uppercase;
-    text-font-family: 'Arial', sans-serif;
-    font-size: 2.5rem;
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  width: 100%;
+  height: 13.965%;
+  background-color: #6d0707;
 }
 
+.school-name {
+  position: absolute;
+  top: 0;
+  left: 30.694%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38.611%;
+  height: 100%;
+  margin: 0;
+  line-height: normal;
+  font-family: "Irish Grover-Regular", Helvetica;
+  font-size: 4rem;
+  color: #ffffff;
+}
+
+header img {
+  position: absolute;
+  top: 16.783%;
+  width: 6.736%;
+  height: 67.832%;
+  object-fit: contain;
+  transition: transform 0.2s;
+}
 
 header img:hover {
   transform: scale(1.15);
 }
 
 header .home-icon {
-  position: absolute;
-    top: 20px;
-    left: 20px;
+  top: 22.378%;
+  left: 1.806%;
+  width: 5.556%;
+  height: 55.944%;
 }
 
 .cart-icon {
-  position: absolute;
-    top: 20px;
-    left: 100px;
+  left: 9.583%;
 }
 
 .logout-icon {
-  position: absolute;
-    top: 20px;
-    left: 180px;
+  left: 19.306%;
 }
 
 .money-icon {
-  position: absolute;
-    top: 20px;
-    right: 20px;
+  left: 73.264%;
 }
 
 .calendar-icon {
-  position: absolute;
-    top: 20px;
-    right: 100px;
+  left: 83.194%;
 }
 
 .search-icon {
- position: absolute;
-    top: 20px;
-    right: 180px;
+  left: 92.153%;
 }
 
 .background-photo {
   position: absolute;
-  top: 72px;
+  top: 7.031%;
   left: 0;
   width: 100%;
-  height: 952px;
+  height: 92.969%;
   object-fit: cover;
 }
 
 .background-panel {
   position: absolute;
-  top: 169px;
-  left: 248px;
-  width: 944px;
-  height: 834px;
+  top: 16.504%;
+  left: 17.222%;
+  width: 65.556%;
+  height: 81.445%;
 }
 
 .logo {
   position: absolute;
-  top: 189px;
-  left: 171px;
-  width: 1103px;
-  height: 303px;
+  top: 18.457%;
+  left: 11.875%;
+  width: 76.597%;
+  height: 29.59%;
 }
 
 h1 {
   position: absolute;
-  top: 384px;
-  left: calc(50% - 261px);
-  width: 529px;
+  top: 37.5%;
+  left: 0;
+  width: 100%;
   margin: 0;
   font-family: "Inter-Black", Helvetica;
-  font-size: 150px;
+  font-size: 6rem;
   font-weight: 900;
   line-height: normal;
   text-align: center;
@@ -119,58 +127,57 @@ h1 {
 
 .red-line {
   position: absolute;
-  width: 96px;
-  height: 12px;
+  width: 6.667%;
+  height: 1.172%;
   background-color: #ed1c24;
   border: 5px solid #000000;
   box-shadow: 0px 4px 4px #00000040;
 }
 
 .left-line {
-  top: 482px;
-  left: 64px;
+  top: 47.07%;
+  left: 4.444%;
 }
 
 .right-line {
-  top: 476px;
-  left: 1245px;
+  top: 46.484%;
+  left: 86.458%;
 }
 
 .main-menu {
   position: absolute;
-  top: 566px;
-  left: 64px;
+  top: 55.273%;
+  left: 4.444%;
   display: flex;
-  gap: 143px;
+  width: 91.458%;
+  height: 15.82%;
+  justify-content: space-between;
 }
 
 .main-menu a {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 212px;
-  height: 152px;
+  width: 16.856%;
+  height: 100%;
   background-color: #ed1c24;
   border: 5px solid #000000;
   font-family: "Inter-Bold", Helvetica;
-  font-size: 42px;
+  font-size: 1.5rem;
   font-weight: 700;
   line-height: normal;
   text-align: center;
   color: #ffffff;
   -webkit-text-stroke: 2px #6e6e6f;
   text-shadow: 0px 4px 4px #00000040;
+  box-sizing: border-box;
 }
 
 .main-menu .history-link {
   flex-direction: column;
-  font-size: 25px;
+  font-size: 1rem;
 }
 
 .history-link span {
-  font-size: 42px;
-}
-
-body {
-  margin: 0;
+  font-size: 1.5rem;
 }

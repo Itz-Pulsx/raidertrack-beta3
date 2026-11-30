@@ -1,0 +1,22 @@
+h2{
+    color: #6e0707;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 75px;
+    font-style: bold;
+    font-weight:300;
+    font-variant: full-width;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    padding: 10px 20px;
+    border-radius: 10px;
+    background: linear-gradient(to left, #000000, #5c5c5c);
+
+    
+}
+body {
+    background: linear-gradient(
+        to bottom,
+        #5C0000 25%,
+        #FFFFFF 75%
+    );
+}

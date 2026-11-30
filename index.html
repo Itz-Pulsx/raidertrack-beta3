@@ -8,6 +8,14 @@
   <link rel="stylesheet" href="global.css">
   <link rel="stylesheet" href="style.css">
 </head>
+<script>
+    function fitPage() {
+      var page = document.querySelector('.page');
+      page.style.zoom = document.documentElement.clientWidth / 1440;
+    }
+    fitPage();
+    window.addEventListener('resize', fitPage);
+  </script>
 <body>
   <div class="page">
 
@@ -55,7 +63,7 @@
         <a href="#">DINING HALLS</a>
 
         <!-- PASTE DINING PLANNER LINK: replace the # inside href="#" below -->
-        <a href="#">DINING PLANAR</a>
+        <a href="#">DINING PLANER</a>
       </nav>
     </main>
 

@@ -43,14 +43,6 @@ header{
   color: #ffffff;
 }
 
-header img {
-  position: absolute;
-  top: 24px;
-  width: 97px;
-  height: 97px;
-  object-fit: cover;
-  transition: transform 0.2s;
-}
 
 header img:hover {
   transform: scale(1.15);

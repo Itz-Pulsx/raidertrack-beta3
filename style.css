@@ -57,30 +57,39 @@ header img:hover {
 }
 
 header .home-icon {
-  top: 32px;
-  left: 26px;
-  width: 80px;
-  height: 80px;
+  position: absolute;
+    top: 20px;
+    left: 20px;
 }
 
 .cart-icon {
-  left: 138px;
+  position: absolute;
+    top: 20px;
+    left: 100px;
 }
 
 .logout-icon {
-  left: 278px;
+  position: absolute;
+    top: 20px;
+    left: 180px;
 }
 
 .money-icon {
-  left: 1055px;
+  position: absolute;
+    top: 20px;
+    right: 20px;
 }
 
 .calendar-icon {
-  left: 1198px;
+  position: absolute;
+    top: 20px;
+    right: 100px;
 }
 
 .search-icon {
-  left: 1327px;
+ position: absolute;
+    top: 20px;
+    right: 180px;
 }
 
 .background-photo {

@@ -1,4 +1,10 @@
-/*Ashtons Style PAGE*/
+/*Ashtons Style PAGE!*/
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
 .page {
   position: relative;
   width: 100%;

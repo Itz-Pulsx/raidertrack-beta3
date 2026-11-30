@@ -2,76 +2,45 @@
 body {
     margin: 0;
     padding: 0;
-}
-header img:hover {
-  transform: scale(1.15);
-}
-th{
-    width: 120px;
-    height: 40px;
-    background-color: #180000;
-    color: #b00000;
-    padding: 5px;
-}
-h1{
-    text-align: center;
-    background-color: #8b0000;
-    color: white;
-}
-h2{
-    text-align: center;
-    color: #b00000;
-    font-size: 40px;
-}
-table{
-    margin: 0 auto;
-}
-td{
-    text-align: center;
-    background-color: #180000;
-    color: #b00000;
-    padding: 8px;
-}
-body{
     background-color: #222222;
 }
-main{
-    background-image: url("images/campus-background.png");
-    background-size: cover;
-    background-position: center;
-    height: 500px;
-}
-.top-bar{
+
+.top-bar {
     background-color: #8b0000;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
     padding: 10px;
 }
 
-.nav-left{
+.top-bar nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-left,
+.nav-right {
     display: flex;
     gap: 15px;
 }
 
-.nav-right{
-    display: flex;
-    gap: 15px;
-}
-
-.top-bar h1{
+.top-bar h1 {
     flex: 1;
-    background-color: transparent;
-    color: white;
-    text-align: center;
     margin: 0;
+    text-align: center;
+    color: white;
 }
-main{
+
+header img:hover {
+    transform: scale(1.15);
+}
+
+main {
     position: relative;
+    min-height: 600px;
+    padding-bottom: 30px;
     overflow: hidden;
 }
 
-.raider-image{
+.raider-image {
     position: absolute;
     width: 450px;
     top: 100px;
@@ -80,12 +49,37 @@ main{
     z-index: 0;
 }
 
+h2 {
+    text-align: center;
+    color: #b00000;
+    font-size: 40px;
+}
+
 main h2,
-table{
+table {
     position: relative;
     z-index: 1;
 }
-table{
+
+table {
+    width: 90%;
     margin: 0 auto;
-    border-spacing: 20px;
+    border-spacing: 12px;
+    font-size: 22px;
+}
+
+th,
+td {
+    text-align: center;
+    background-color: #180000;
+    color: #b00000;
+}
+
+th {
+    height: 60px;
+    padding: 10px;
+}
+
+td {
+    padding: 25px 10px;
 }

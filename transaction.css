@@ -1,4 +1,8 @@
 /* Zolani */
+body {
+    margin: 0;
+    padding: 0;
+}
 th{
     width: 120px;
     height: 40px;

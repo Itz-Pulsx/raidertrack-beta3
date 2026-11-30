@@ -1,0 +1,95 @@
+/* Mohamed's CSS Page*/
+h1{
+    text-align: center;
+    text-transform: uppercase;
+    text-font-family: 'Arial', sans-serif;
+    font-size: 2.5rem;
+}
+body {
+    margin: 0;
+    padding: 0;
+}
+header{
+    position: absolute;
+    color: white;
+    top: 0rem;
+    background-color: #6E0707;
+    width:  100%;
+    padding: 0rem;   
+}   
+
+ul {
+    list-style: none;
+}
+
+.accordion {
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    width: 100%;
+    border: none;
+    text-align: left;
+    font-size: 2.5rem;
+    padding: .75rem;
+    font-family: Georgia, serif;
+}
+
+.accordion:hover {
+    color: #6E0707;
+}
+
+.panel {
+    display: none;
+    padding-left: 2.5rem;
+    font-size: 1.5rem;
+    color: #333;
+}
+
+
+img{
+    width: 3.125rem;
+    height: 3.125rem;
+}
+.home-icon{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+.cart-icon{
+    position: absolute;
+    top: 20px;
+    left: 100px;
+}
+.enter-icon{
+    position: absolute;
+    top: 20px;
+    left: 180px;
+}
+
+.logo{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+.calendar-icon{
+    position: absolute;
+    top: 20px;
+    right: 100px;
+}
+.food-icon{
+    position: absolute;
+    top: 20px;
+    right: 180px;
+}
+.list1{
+    position: absolute;
+    top: 60px;
+    left: 40px;
+    font-size: 3.125rem;
+}
+.list2{
+    position: absolute;
+    top: 80px;
+    right: 60px;
+    font-size: 3.125rem;
+}

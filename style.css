@@ -85,12 +85,8 @@ header .home-icon {
 }
 
 .background-photo {
-  position: absolute;
-  top: 72px;
-  left: 0;
-  width: 1440px;
-  height: 952px;
-  object-fit: cover;
+    width: 100%;
+    height: auto;
 }
 
 .background-panel {
